@@ -1,5 +1,5 @@
 # Resolution transfer for a Fourier Neural Operator on Allen–Cahn
-This experiment was conducted for UCI STATS 295, taught by Professor Wenzhuo Zhou in Fall 2026.
+This experiment was conducted for STATS 295, taught by Professor Wenzhuo Zhou in Fall 2026, UC Irvine.
 
 Does evaluating a Fourier Neural Operator (FNO) on a finer grid improve accuracy over Fourier-interpolating its coarse prediction? This benchmark learns the map from a periodic initial condition to the solution at time 2 for
 
