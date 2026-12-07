@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+/smoke/
+/results/
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.log
+/fno-allen-cahn-overleaf.zip
+/fno-allen-cahn-report.pdf
